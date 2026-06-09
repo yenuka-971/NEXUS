@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>NEXUS | Professional Agency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="preloader">
+    <div class="preloader-ring">
+        <div class="ring-spinner"></div>
+        <div class="preloader-logo">NEXUS</div>
+    </div>
+    <div class="preloader-text">Loading experience...</div>
+</div>
+
+<div id="mainContent" style="display:none;">
+<header>
+    <div class="container">
+        <div class="nav-bar">
+            <!-- NEW PROFESSIONAL LOGO WITH ICON + GRADIENT TEXT -->
+            <div class="logo" data-aos="fade-right">
+                <div class="logo-icon-wrapper">
+                    <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 4L36 14L20 24L4 14L20 4Z" stroke="url(#logoGrad)" stroke-width="2" stroke-linejoin="round" fill="white"/>
+                        <path d="M20 14L36 24L20 34L4 24L20 14Z" stroke="url(#logoGrad)" stroke-width="2" stroke-linejoin="round" fill="white"/>
+                        <path d="M20 24L32 32" stroke="url(#logoGrad)" stroke-width="2" stroke-linecap="round"/>
+                        <defs>
+                            <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#2563eb"/>
+                                <stop offset="100%" stop-color="#7c3aed"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span class="logo-text">NEXUS</span>
+            </div>
+            <!-- END LOGO -->
+            <button class="menu-toggle" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="header-tools">
+                <div class="weather-widget" id="weatherWidget">
+                    <i class="fas fa-cloud-sun"></i> <span id="weatherTemp">--°C</span>
+                    <span id="weatherDesc">loading...</span>
+                </div>
+                <div class="search-widget">
+                    <input type="text" id="globalSearchInput" placeholder="Search projects...">
+                    <i class="fas fa-search"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section id="home">
+        <div class="container hero">
+            <div class="hero-content" data-aos="fade-up">
+                <span class="hero-badge"><i class="fas fa-bolt"></i> premium digital agency</span>
+                <h1>Ideas that turn into <span style="color:#2563eb;">impact</span></h1>
+                <div class="typed-wrapper">
+                    <span class="typed-prefix">We create </span>
+                    <span id="typed-words" class="typed-words"></span>
+                </div>
+                <a href="#contact" class="btn-primary"><i class="fas fa-paper-plane"></i> Start a project</a>
+                <p class="hero-subtext">and conversion-focused websites & brands.</p>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+                <i class="fas fa-code-branch"></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">What we deliver</div>
+            <div class="section-sub" data-aos="fade-up">High-end development, UI/UX and brand solutions.</div>
+            <div class="cards-grid">
+                <div class="service-card" data-aos="zoom-in"><i class="fas fa-globe service-icon"></i><h3>Web Dev</h3><p>Ultra-fast websites</p></div>
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="100"><i class="fas fa-paintbrush service-icon"></i><h3>UI/UX</h3><p>Pixel perfect</p></div>
+                <div class="service-card" data-aos="zoom-in" data-aos-delay="200"><i class="fas fa-chart-line service-icon"></i><h3>SEO</h3><p>Data-driven growth</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="section" style="background:#fefefe;">
+        <div class="container">
+            <div class="section-title" data-aos="fade-right">Selected works</div>
+            <div class="section-sub" data-aos="fade-left">Real projects that made difference</div>
+            <div class="project-search-bar" data-aos="fade-up">
+                <input type="text" id="projectSearchInput" placeholder="🔍 Filter projects by name...">
+                <span id="filterResultCount"></span>
+            </div>
+            <div class="swiper mySwiper" data-aos="fade-up">
+                <div class="swiper-wrapper" id="swiperWrapper"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <div class="carousel-info">Page <span id="currentPageSwiper">1</span> / <span id="totalPagesSwiper">1</span></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="testimonial-card" data-aos="fade-up">
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p>"Absolutely stunning work — exceeded expectations. 5-star Fiverr experience."</p>
+                <h4>— Alex Morgan / Startup founder</h4>
+            </div>
+            <div class="counters" style="display:flex; justify-content:center; gap:50px; flex-wrap:wrap; margin-top:70px;">
+                <div class="counter-item"><div class="counter-number" data-target="187">0</div><p>Projects completed</p></div>
+                <div class="counter-item"><div class="counter-number" data-target="52">0</div><p>Happy clients</p></div>
+                <div class="counter-item"><div class="counter-number" data-target="24">0</div><p>Team members</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">Let's create</div>
+            <div class="contact-form" data-aos="zoom-in">
+                <form id="demoContactForm">
+                    <input type="email" id="email" placeholder="Email address" required>
+                    <textarea rows="4" placeholder="Project idea..." id="message" required></textarea>
+                    <button type="submit" class="btn-primary">Send message</button>
+                </form>
+                <p id="formStatus"></p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<div class="bottom-info-bar">
+    <div class="copyright-text">
+        © 2026 NEXUS. ALL RIGHTS RESERVED. ARCHITECTED BY SHANAKA D
+    </div>
+    <div class="center-info">
+        <span id="liveTime"></span>
+        <span class="separator">|</span>
+        <span><i class="fas fa-cloud-moon"></i> 28°C Party cloudy</span>
+    </div>
+</div>
+
+</div> <!-- end mainContent -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
